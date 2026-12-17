@@ -10,7 +10,9 @@
             gap 8           ; المسافة بين الكرسي والطاولة
             os (getvar "OSMODE"))
       (setvar "OSMODE" 0)
-      (command "_.RECTANG" (list x y) (list (+ x tw) (+ y th)))
+      (initget "Yes No")
+      (if (= (getkword "\nDraw table rectangle too? [Yes/No] <No>: ") "Yes")
+        (command "_.RECTANG" (list x y) (list (+ x tw) (+ y th))))
       ;; كرسيان يسار + كرسيان يمين
       (command "_.RECTANG" (list (- x gap cw) (+ y 7)) (list (- x gap) (+ y 7 cw)))
       (command "_.RECTANG" (list (- x gap cw) (- (+ y th) 7 cw)) (list (- x gap) (- (+ y th) 7)))
