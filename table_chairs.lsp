@@ -5,8 +5,8 @@
   (if p
     (progn
       (setq x (car p) y (cadr p)
-            tw 90  th 110   ; عرض وطول الطاولة
-            cw 45           ; مقاس الكرسي (مربع)
+            tw 80  th 100   ; عرض وطول الطاولة
+            cw 40           ; مقاس الكرسي (مربع)
             gap 8           ; المسافة بين الكرسي والطاولة
             os (getvar "OSMODE"))
       (setvar "OSMODE" 0)
